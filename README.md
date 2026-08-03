@@ -23,7 +23,7 @@ Foco em **backend, desenvolvimento de sistemas e bancos de dados**.
 ### Ferramentas & Ambiente
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=git,github,linux,vscode,rider,nvim" />
+  <img src="https://skillicons.dev/icons?i=git,github,linux,vscode,rider,neovim" />
 </p>
 
 ---
