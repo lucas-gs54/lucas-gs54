@@ -11,7 +11,7 @@ Foco em **backend, desenvolvimento de sistemas e bancos de dados**.
 ### Backend
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=cs,dotnet,cpp" />
+  <img src="https://skillicons.dev/icons?i=rust,python,cs" />
 </p>
 
 ### Banco de Dados
